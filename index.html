@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -6,204 +7,797 @@
   <meta name="theme-color" content="#102d25">
   <meta name="description" content="A personal message of love and gratitude, created especially for Linda.">
   <meta name="robots" content="noindex, nofollow, noarchive">
+
   <title>With Love and Gratitude | For Linda</title>
+
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
+
   <script type="module" src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/card.js"></script>
 </head>
+
 <body>
+
   <a class="skip-link" href="#main-content">Skip to content</a>
 
+  <!-- HEADER -->
   <header class="site-header">
+
     <a class="brand" href="#welcome" aria-label="With Love and Gratitude, home">
       <span class="brand-mark" aria-hidden="true">L</span>
       <span class="brand-name">With Love <span>&amp; Gratitude</span></span>
     </a>
 
-    <button class="menu-toggle" type="button" aria-expanded="false"
-      aria-controls="primary-navigation" aria-label="Open navigation">
-      <span></span><span></span><span></span>
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="primary-navigation"
+      aria-label="Open navigation"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
     </button>
 
     <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
       <a href="#story">The Difference</a>
+      <a href="#gallery">Photographs</a>
       <a href="#letter">My Message</a>
       <a href="#curtis">Curtis</a>
       <a href="#wishes">2027 Wishes</a>
       <a href="#final-message">A Message for You</a>
+      <a href="#keepsake">Christmas Card</a>
     </nav>
+
   </header>
 
+
   <main id="main-content">
-    <section class="welcome section-shell" id="welcome" aria-labelledby="welcome-title">
-      <div class="welcome-content">
-        <p class="eyebrow">A personal tribute · Christmas 2026 · New Year 2027</p>
-        <p class="welcome-kicker">Especially for you</p>
-        <h1 id="welcome-title">With Love <span>&amp; Gratitude</span></h1>
-        <p class="welcome-recipient">Linda</p>
-        <div class="gold-rule" aria-hidden="true"></div>
-        <p class="welcome-intro">
-          Some people make a difference in our lives in ways that words
-          can never fully describe.
-        </p>
-        <a class="text-link" href="#story">Explore your tribute <span aria-hidden="true">↓</span></a>
+
+    <!-- WELCOME SECTION -->
+    <section
+      class="welcome section-shell"
+      id="welcome"
+      aria-labelledby="welcome-title"
+    >
+
+      <div class="welcome-layout">
+
+        <div class="welcome-content">
+
+          <p class="eyebrow">
+            A personal expression of love · Christmas 2026 · New Year 2027
+          </p>
+
+          <p class="welcome-kicker">Especially for you</p>
+
+          <h1 id="welcome-title">
+            With Love <span>&amp; Gratitude</span>
+          </h1>
+
+          <p class="welcome-recipient">Linda</p>
+
+          <div class="gold-rule" aria-hidden="true"></div>
+
+          <p class="welcome-intro">
+            Some people make a difference in our lives in ways that words
+            can never fully describe.
+          </p>
+
+          <a class="text-link" href="#story">
+            Explore this special message <span aria-hidden="true">↓</span>
+          </a>
+
+        </div>
+
+        <figure class="welcome-photo">
+
+          <div class="welcome-photo-frame">
+            <img
+              src="assets/images/linda1.jpg"
+              alt="Linda"
+              fetchpriority="high"
+            >
+          </div>
+
+          <figcaption>With love and gratitude</figcaption>
+
+        </figure>
+
       </div>
+
       <div class="welcome-decoration" aria-hidden="true">
         <span class="orb orb-one"></span>
         <span class="orb orb-two"></span>
         <span class="fine-line"></span>
       </div>
+
     </section>
 
-    <section class="countdown-section section-shell" aria-labelledby="countdown-title">
+
+    <!-- COUNTDOWN SECTION -->
+    <section
+      class="countdown-section section-shell"
+      aria-labelledby="countdown-title"
+    >
+
       <div class="section-heading">
         <p class="eyebrow">A season of gratitude</p>
         <h2 id="countdown-title">Two moments to celebrate</h2>
         <p>Counting down to Christmas and the beginning of a new year.</p>
       </div>
+
       <div class="countdown-grid">
+
         <article class="countdown-card">
+
           <p class="countdown-label">Christmas Day</p>
           <p class="countdown-date">25 December 2026</p>
+
           <div class="countdown-values" data-countdown="christmas" aria-live="off">
-            <span><strong data-unit="days">--</strong><small>Days</small></span>
-            <span><strong data-unit="hours">--</strong><small>Hours</small></span>
-            <span><strong data-unit="minutes">--</strong><small>Minutes</small></span>
-            <span><strong data-unit="seconds">--</strong><small>Seconds</small></span>
+
+            <span>
+              <strong data-unit="days">--</strong>
+              <small>Days</small>
+            </span>
+
+            <span>
+              <strong data-unit="hours">--</strong>
+              <small>Hours</small>
+            </span>
+
+            <span>
+              <strong data-unit="minutes">--</strong>
+              <small>Minutes</small>
+            </span>
+
+            <span>
+              <strong data-unit="seconds">--</strong>
+              <small>Seconds</small>
+            </span>
+
           </div>
-          <p class="countdown-status" data-countdown-status="christmas">A special day is approaching.</p>
+
+          <p class="countdown-status" data-countdown-status="christmas">
+            A special day is approaching.
+          </p>
+
         </article>
+
+
         <article class="countdown-card">
+
           <p class="countdown-label">New Year's Day</p>
           <p class="countdown-date">1 January 2027</p>
+
           <div class="countdown-values" data-countdown="new-year" aria-live="off">
-            <span><strong data-unit="days">--</strong><small>Days</small></span>
-            <span><strong data-unit="hours">--</strong><small>Hours</small></span>
-            <span><strong data-unit="minutes">--</strong><small>Minutes</small></span>
-            <span><strong data-unit="seconds">--</strong><small>Seconds</small></span>
+
+            <span>
+              <strong data-unit="days">--</strong>
+              <small>Days</small>
+            </span>
+
+            <span>
+              <strong data-unit="hours">--</strong>
+              <small>Hours</small>
+            </span>
+
+            <span>
+              <strong data-unit="minutes">--</strong>
+              <small>Minutes</small>
+            </span>
+
+            <span>
+              <strong data-unit="seconds">--</strong>
+              <small>Seconds</small>
+            </span>
+
           </div>
-          <p class="countdown-status" data-countdown-status="new-year">A new chapter is approaching.</p>
+
+          <p class="countdown-status" data-countdown-status="new-year">
+            A new chapter is approaching.
+          </p>
+
         </article>
+
       </div>
-      <p class="small-note">Countdowns use the date and time settings of the device viewing this page.</p>
+
+      <p class="small-note">
+        Countdowns use the date and time settings of the device viewing this page.
+      </p>
+
     </section>
 
-    <section class="intro-section section-shell" aria-labelledby="intro-title">
+
+    <!-- INTRODUCTION SECTION -->
+    <section
+      class="intro-section section-shell"
+      aria-labelledby="intro-title"
+    >
+
       <p class="eyebrow">A few words from me</p>
-      <h2 id="intro-title" class="reveal">Linda, this little gift is especially for you.</h2>
+
+      <h2 id="intro-title" class="reveal">
+        Linda, this little gift is especially for you.
+      </h2>
+
       <p class="intro-copy reveal">
         It is a small expression of gratitude for the kindness, encouragement
         and support you have shown me and Curtis. I hope you enjoy this
         reflection on the difference you have made.
       </p>
+
     </section>
 
-    <section class="content-section section-shell" id="story" aria-labelledby="story-title">
+
+    <!-- OUR JOURNEY -->
+    <section
+      class="content-section section-shell"
+      id="story"
+      aria-labelledby="story-title"
+    >
+
       <div class="section-heading">
         <p class="eyebrow">Our journey</p>
         <h2 id="story-title">The Difference You Made</h2>
-        <p>A reflection on the many seasons in which your care has mattered.</p>
+        <p>
+          A reflection on the many seasons in which your care has mattered.
+        </p>
       </div>
+
       <div class="chapter-list">
+
         <article class="chapter-card reveal">
           <span class="chapter-number">01</span>
-          <div><h3>The foundations</h3><p>Your support during my education helped me continue building the foundations for my future.</p></div>
+          <div>
+            <h3>The foundations</h3>
+            <p>
+              Your support during my education helped me continue building
+              the foundations for my future.
+            </p>
+          </div>
         </article>
+
         <article class="chapter-card reveal">
           <span class="chapter-number">02</span>
-          <div><h3>Growing through life</h3><p>Your advice, encouragement, kindness and generosity have been meaningful parts of my journey into adulthood.</p></div>
+          <div>
+            <h3>Growing through life</h3>
+            <p>
+              Your advice, encouragement, kindness and generosity have been
+              meaningful parts of my journey into adulthood.
+            </p>
+          </div>
         </article>
+
         <article class="chapter-card reveal">
           <span class="chapter-number">03</span>
-          <div><h3>Through difficult seasons</h3><p>Even during challenging times, you have continued to show care in practical and meaningful ways.</p></div>
+          <div>
+            <h3>Through difficult seasons</h3>
+            <p>
+              Even during challenging times, you have continued to show
+              care in practical and meaningful ways.
+            </p>
+          </div>
         </article>
+
         <article class="chapter-card reveal">
           <span class="chapter-number">04</span>
-          <div><h3>A new generation</h3><p>Your love and support have reached beyond me to Curtis, and that means more than I can easily express.</p></div>
+          <div>
+            <h3>A new generation</h3>
+            <p>
+              Your love and support have reached beyond me to Curtis,
+              and that means more than I can easily express.
+            </p>
+          </div>
         </article>
+
       </div>
+
     </section>
 
-    <section class="content-section letter-section section-shell" id="letter" aria-labelledby="letter-title">
+
+    <!-- CINEMATIC PHOTOGRAPH GALLERY -->
+    <section
+      class="gallery-section section-shell"
+      id="gallery"
+      aria-labelledby="gallery-title"
+    >
+
+      <div class="section-heading">
+        <p class="eyebrow">A collection of moments</p>
+        <h2 id="gallery-title">Through the Years</h2>
+        <p>
+          Some moments are worth keeping close. Each photograph holds
+          a special place in this collection of memories.
+        </p>
+      </div>
+
+      <div
+        class="photo-gallery reveal"
+        data-gallery
+        aria-label="Photograph slideshow"
+      >
+
+        <div class="gallery-stage" aria-live="off">
+
+          <figure class="gallery-slide is-active" data-gallery-slide aria-hidden="false">
+            <img
+              src="assets/images/linda1.jpg"
+              alt="Photograph one"
+              loading="eager"
+              decoding="async"
+            >
+          </figure>
+
+          <figure class="gallery-slide" data-gallery-slide aria-hidden="true">
+            <img
+              src="assets/images/linda2.jpg"
+              alt="Photograph two"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+
+          <figure class="gallery-slide" data-gallery-slide aria-hidden="true">
+            <img
+              src="assets/images/linda3.jpg"
+              alt="Photograph three"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+
+          <figure class="gallery-slide" data-gallery-slide aria-hidden="true">
+            <img
+              src="assets/images/linda4.jpg"
+              alt="Photograph four"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+
+          <figure class="gallery-slide" data-gallery-slide aria-hidden="true">
+            <img
+              src="assets/images/linda5.jpg"
+              alt="Photograph five"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+
+        </div>
+
+
+        <div class="gallery-controls">
+
+          <button
+            class="gallery-arrow"
+            type="button"
+            data-gallery-prev
+            aria-label="Previous photograph"
+          >
+            <span aria-hidden="true">←</span>
+          </button>
+
+          <div class="gallery-dots" role="group" aria-label="Choose a photograph">
+
+            <button
+              class="gallery-dot is-active"
+              type="button"
+              data-gallery-dot="0"
+              aria-label="Show photograph 1"
+              aria-pressed="true"
+            ></button>
+
+            <button
+              class="gallery-dot"
+              type="button"
+              data-gallery-dot="1"
+              aria-label="Show photograph 2"
+              aria-pressed="false"
+            ></button>
+
+            <button
+              class="gallery-dot"
+              type="button"
+              data-gallery-dot="2"
+              aria-label="Show photograph 3"
+              aria-pressed="false"
+            ></button>
+
+            <button
+              class="gallery-dot"
+              type="button"
+              data-gallery-dot="3"
+              aria-label="Show photograph 4"
+              aria-pressed="false"
+            ></button>
+
+            <button
+              class="gallery-dot"
+              type="button"
+              data-gallery-dot="4"
+              aria-label="Show photograph 5"
+              aria-pressed="false"
+            ></button>
+
+          </div>
+
+          <button
+            class="gallery-arrow"
+            type="button"
+            data-gallery-next
+            aria-label="Next photograph"
+          >
+            <span aria-hidden="true">→</span>
+          </button>
+
+        </div>
+
+
+        <div class="gallery-footer">
+
+          <span class="gallery-counter" data-gallery-counter aria-live="polite">
+            01 / 05
+          </span>
+
+          <button
+            class="gallery-pause"
+            type="button"
+            data-gallery-pause
+            aria-pressed="false"
+          >
+            Pause slideshow
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PERSONAL LETTER -->
+    <section
+      class="content-section letter-section section-shell"
+      id="letter"
+      aria-labelledby="letter-title"
+    >
+
       <div class="section-heading">
         <p class="eyebrow">From my heart</p>
         <h2 id="letter-title">A Heart Full of Gratitude</h2>
       </div>
+
       <div class="letter-placeholder reveal">
+
         <p class="letter-lead">Dear Linda,</p>
+
         <p>
           I want you to know that I see the many ways you have stood by me.
           Your support has reached into different parts of my life, from my
           education to the responsibilities and challenges of adulthood.
         </p>
+
         <p>
           I may never be able to repay everything you have done, but I will
           always appreciate you. I want to keep working hard and make something
           meaningful out of the opportunities your kindness has helped provide.
         </p>
-        <p>Thank you for being someone I can depend on.</p>
-        <p class="signature">With love and gratitude,<br><span>Lucky</span></p>
+
+        <p>
+          Thank you for being someone I can depend on.
+        </p>
+
+        <p class="signature">
+          With love and gratitude,<br>
+          <span>Lucky</span>
+        </p>
+
       </div>
+
     </section>
 
-    <section class="content-section curtis-section section-shell" id="curtis" aria-labelledby="curtis-title">
+
+    <!-- CURTIS SECTION -->
+    <section
+      class="content-section curtis-section section-shell"
+      id="curtis"
+      aria-labelledby="curtis-title"
+    >
+
       <div class="section-heading">
         <p class="eyebrow">A special place in his life</p>
         <h2 id="curtis-title">Your Love Reaches Further</h2>
-        <p>A message of appreciation for the care you have extended to Curtis.</p>
+        <p>
+          A message of appreciation for the care you have extended to Curtis.
+        </p>
       </div>
+
       <div class="curtis-message reveal">
-        <div class="photo-placeholder" role="img" aria-label="A family photograph will be added here">
-          <span>Photograph to be added</span>
-        </div>
+
+        <figure class="curtis-photo">
+          <img
+            src="assets/images/cc.png"
+            alt="Curtis"
+            width="254"
+            height="318"
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption>With love, Curtis</figcaption>
+        </figure>
+
         <div class="curtis-copy">
+
           <p>
             When you support Curtis, you are doing more than helping a child.
             You are helping me carry one of the greatest responsibilities of
             my life.
           </p>
+
           <p>
             I hope that as he grows, he will understand the love, kindness and
             support you have shown him, and always appreciate the special place
             you hold in his life.
           </p>
+
         </div>
+
       </div>
+
     </section>
 
-    <section class="content-section wishes-section section-shell" id="wishes" aria-labelledby="wishes-title">
+
+    <!-- TWELVE WISHES FOR 2027 -->
+    <section
+      class="content-section wishes-section section-shell"
+      id="wishes"
+      aria-labelledby="wishes-title"
+    >
+
       <div class="section-heading">
         <p class="eyebrow">A new chapter</p>
         <h2 id="wishes-title">Twelve Wishes for 2027</h2>
-        <p>Four hopes for the year ahead, expressed through twelve wishes.</p>
+        <p>
+          Twelve wishes for the year ahead, inspired by prosperity,
+          good health, happiness and the fulfilment of dreams.
+        </p>
       </div>
+
       <div class="wish-grid">
-        <article class="wish-card reveal"><span>01</span><h3>Prosperity</h3><p>May your efforts produce meaningful rewards.</p></article>
-        <article class="wish-card reveal"><span>02</span><h3>Good health</h3><p>May you enjoy good health throughout the year.</p></article>
-        <article class="wish-card reveal"><span>03</span><h3>Happiness</h3><p>May your days hold genuine happiness and contentment.</p></article>
-        <article class="wish-card reveal"><span>04</span><h3>Fulfilment</h3><p>May the dreams you have carried move closer to reality.</p></article>
+
+        <article class="wish-card reveal">
+          <span>01 · JANUARY</span>
+          <h3>Meaningful rewards</h3>
+          <p>May your efforts produce meaningful rewards.</p>
+        </article>
+
+        <article class="wish-card reveal">
+          <span>02 · FEBRUARY</span>
+          <h3>Business growth</h3>
+          <p>May your business ambitions grow into reality.</p>
+        </article>
+
+        <article class="wish-card reveal">
+          <span>03 · MARCH</span>
+          <h3>Greater prosperity</h3>
+          <p>May new opportunities open doors to greater prosperity.</p>
+        </article>
+
+        <article class="wish-card reveal">
+          <span>04 · APRIL</span>
+          <h3>Good health</h3>
+          <p>May you enjoy good health throughout the year.</p>
+        </article>
+
+        <article class="wish-card reveal">
+          <span>05 · MAY</span>
+          <h3>Strength and energy</h3>
+          <p>May you have strength and energy for everything ahead.</p>
+        </article>
+
+        <article class="wish-card reveal">
+          <span>06 · JUNE</span>
+          <h3>Fulfilling years</h3>
+          <p>May you enjoy many more fulfilling years.</p>
+        </article>
+
+        <article class="wish-card reveal">
+          <span>07 · JULY</span>
+          <h3>Peace at home</h3>
+          <p>May your home be filled with peace.</p>
+        </article>
+
+        <article class="wish-card reveal">
+          <span>08 · AUGUST</span>
+          <h3>Genuine happiness</h3>
+          <p>May you experience genuine happiness.</p>
+        </article>
+
+        <article class="wish-card reveal">
+          <span>09 · SEPTEMBER</span>
+          <h3>Time for yourself</h3>
+          <p>May you find time to enjoy the things that matter to you.</p>
+        </article>
+
+        <article class="wish-card reveal">
+          <span>10 · OCTOBER</span>
+          <h3>Dreams coming closer</h3>
+          <p>May the dreams you have carried for years come closer.</p>
+        </article>
+
+        <article class="wish-card reveal">
+          <span>11 · NOVEMBER</span>
+          <h3>Achievements worth celebrating</h3>
+          <p>May your hard work lead to achievements you can celebrate.</p>
+        </article>
+
+        <article class="wish-card reveal">
+          <span>12 · DECEMBER</span>
+          <h3>A beautiful year</h3>
+          <p>May 2027 bring you beautiful opportunities and fulfilment.</p>
+        </article>
+
       </div>
-      <p class="small-note">The full twelve-wish presentation will be developed in the next content stage.</p>
+
     </section>
 
-    <section class="final-section section-shell" id="final-message" aria-labelledby="final-title">
+
+    <!-- FINAL PERSONAL MESSAGE -->
+    <section
+      class="final-section section-shell"
+      id="final-message"
+      aria-labelledby="final-title"
+    >
+
       <p class="eyebrow">A final thought</p>
+
       <h2 id="final-title">A Message Just for You</h2>
-      <p class="final-teaser">There is something I want you to remember.</p>
-      <button class="reveal-button" type="button" aria-expanded="false" aria-controls="hidden-message">
+
+      <p class="final-teaser">
+        There is something I want you to remember.
+      </p>
+
+      <button
+        class="reveal-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="hidden-message"
+      >
         Reveal my message
       </button>
+
       <div class="hidden-message" id="hidden-message" hidden>
-        <p>After Mum, there is only you who truly care.</p>
-        <p>Your kindness has not gone unnoticed, and your place in my life will always be special.</p>
-        <p class="signature">With love and gratitude,<br><span>Lucky</span></p>
+
+        <p>
+          Not everyone who touches our lives stays close through every season.
+          But you have, and that is something I will never take for granted.
+        </p>
+
+        <p>
+          Your love, kindness and unwavering support have made a difference
+          in my life in ways words can hardly explain. If there is one thing
+          I hope you never doubt, it is how deeply you are appreciated and loved.
+        </p>
+
+        <p class="signature">
+          With love and a grateful heart,<br>
+          <span>Lucky</span>
+        </p>
+
       </div>
+
     </section>
+
+
+    <!-- DOWNLOADABLE KEEPSAKE CARD -->
+    <section
+      class="keepsake-section section-shell"
+      id="keepsake"
+      aria-labelledby="keepsake-title"
+    >
+
+      <div class="section-heading">
+        <p class="eyebrow">A little keepsake to keep</p>
+        <h2 id="keepsake-title">A Christmas Wish</h2>
+        <p>
+          A special greeting for Christmas 2026 and the New Year.
+          A little keepsake to save and cherish.
+        </p>
+      </div>
+
+      <div class="keepsake-preview-wrap">
+
+        <article class="keepsake-card" id="keepsake-card">
+
+          <div class="keepsake-card-inner">
+
+            <p class="keepsake-card-eyebrow">
+              A SPECIAL CHRISTMAS WISH
+            </p>
+
+            <div class="keepsake-card-rule" aria-hidden="true"></div>
+
+            <h3>
+              With Love
+              <span>&amp; Gratitude</span>
+            </h3>
+
+            <figure class="keepsake-card-photo">
+              <img
+                src="assets/images/linda1.jpg"
+                alt="Linda"
+                id="keepsake-photo"
+                width="480"
+                height="480"
+                loading="eager"
+                decoding="async"
+              >
+            </figure>
+
+            <div class="keepsake-card-message">
+              <h4>Merry Christmas!</h4>
+              <p>
+                May 2027 bring you prosperity, happiness
+                and beautiful new opportunities.
+              </p>
+            </div>
+
+            <div class="keepsake-card-signature">
+              <span>With love,</span>
+              <strong>Curtis</strong>
+            </div>
+
+            <div class="keepsake-card-bottom">
+              <span>CHRISTMAS 2026</span>
+              <span>NEW YEAR 2027</span>
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+      <div class="keepsake-downloads">
+
+        <button
+          type="button"
+          class="keepsake-download-button"
+          id="download-card-png"
+        >
+          Download PNG
+        </button>
+
+        <button
+          type="button"
+          class="keepsake-download-button keepsake-pdf-button"
+          id="download-card-pdf"
+        >
+          Download PDF
+        </button>
+
+      </div>
+
+      <p class="keepsake-note" id="keepsake-status" aria-live="polite">
+        Your Christmas card is ready.
+      </p>
+
+    </section>
+
   </main>
 
+
+  <!-- FOOTER -->
   <footer class="site-footer">
+
     <p>Created with love and gratitude for Linda.</p>
     <p>Christmas 2026 · New Year 2027</p>
+
   </footer>
+
 </body>
 </html>
